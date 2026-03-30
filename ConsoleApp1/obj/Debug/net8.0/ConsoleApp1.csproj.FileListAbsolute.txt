@@ -1,0 +1,15 @@
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/bin/Debug/net8.0/ConsoleApp1
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/bin/Debug/net8.0/ConsoleApp1.deps.json
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/bin/Debug/net8.0/ConsoleApp1.runtimeconfig.json
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/bin/Debug/net8.0/ConsoleApp1.dll
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/bin/Debug/net8.0/ConsoleApp1.pdb
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/ConsoleApp1.AssemblyInfoInputs.cache
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/ConsoleApp1.AssemblyInfo.cs
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/ConsoleApp1.csproj.CoreCompileInputs.cache
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/ConsoleApp1.sourcelink.json
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/ConsoleApp1.dll
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/refint/ConsoleApp1.dll
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/ConsoleApp1.pdb
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/ConsoleApp1.genruntimeconfig.cache
+/home/hasan-alaskar/Desktop/asp_course/ConsoleApp1/obj/Debug/net8.0/ref/ConsoleApp1.dll
